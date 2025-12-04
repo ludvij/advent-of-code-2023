@@ -1,0 +1,14 @@
+.vscode/
+
+Makefile
+*.make
+.cache
+
+compile_commands.json
+.clangd
+
+input.txt
+
+# executables
+bin/
+bin-int/
